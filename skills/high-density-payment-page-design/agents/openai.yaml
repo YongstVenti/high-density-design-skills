@@ -1,0 +1,4 @@
+interface:
+  display_name: "High-Density Payment Page Design"
+  short_description: "Dense pricing pages with calmer layered information"
+  default_prompt: "Use $high-density-payment-page-design to redesign this pricing or payment page without reducing its content."
